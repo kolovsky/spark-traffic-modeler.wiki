@@ -30,14 +30,14 @@ To use STM in your use case you need a few input datasets:
 * **Origin-destination matrix** or matrices for different vehicle types and/or time periods.
 * **Traffic census** on road network neuralgic points (used for calibration of the model).
 
-## How does it work?
+## Architecture
 * An initial basic traffic model is calculated in the traditional way by traffic engineers that possess in depth knowledge about the area of interested (demography, road network, traffic census) or it can be calculated by STM (then calibration needs to be run as well).
 * A client/server solution (see figure 1) then :
   * Interactively gather user input (road closures, new road planning, etc.) via HSlayers based GUI.
   * Generate alternative traffic models in near real-time (secs/mins) and portray it in a web client.
 
 Figure 1. Architecture of PoliVisu platform components for interactive traffic modelling
-Where can you try it?
+## Where can you try it?
 At the time there is no publicly accessible STM app available. If you would like to get access to alpha release of STM app (demonstrated on the video) please contact us via email.
 
 ## Affiliations
