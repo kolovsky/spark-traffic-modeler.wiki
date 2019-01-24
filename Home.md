@@ -1,5 +1,5 @@
-# Spark Traffic Modeler Wiki
-**Traffic is dynamic, your decision making should be too.**
+# Spark Traffic Modeler
+**Traffic is dynamic, your decision making should be too!**
 
 Spark Traffic Modeler (STM) is a tool for transport modeling developed in collaboration between traffic engineers, IT and GIS specialist. It can be fully implemented in server environment with an application programming interface (API) for mobile and web applications.  This creates an opportunity for a city or a region government representatives to test various traffic scenarios within seconds without a need to install and learn how to use desktop traffic modelling software or contacting traffic engineers every time a new roadwork appears in the region.
 ## How does it work?
