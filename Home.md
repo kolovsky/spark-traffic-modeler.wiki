@@ -1,6 +1,8 @@
 # Spark Traffic Modeler
 **Traffic is dynamic, your decision making should be too!**
 
+_[Video demonstration](https://youtu.be/5ixN6qoCwrI)_
+
 Spark Traffic Modeler (STM) is a tool for transport modeling developed in collaboration between traffic engineers, IT and GIS specialist. It can be fully implemented in server environment with an application programming interface (API) for mobile and web applications.  This creates an opportunity for a city or a region government representatives to test various traffic scenarios within seconds without a need to install and learn how to use desktop traffic modelling software or contacting traffic engineers every time a new roadwork appears in the region.
 ## How does it work?
 STM is a server based solution for regional traffic modeling that allows city or a region planners to change various network parameters (see Key Features) and see the effects of those changes in traffic flow in near real-time. This is made possible by STM´s API.
@@ -38,7 +40,7 @@ To use STM in your use case you need a few input datasets:
 
 Figure 1. Architecture of PoliVisu platform components for interactive traffic modelling
 ## Where can you try it?
-At the time there is no publicly accessible STM app available. If you would like to get access to alpha release of STM app (demonstrated on the video) please contact us via email.
+At the time there is no publicly accessible STM app available. If you would like to get access to alpha release of STM app (demonstrated on the [video](https://youtu.be/5ixN6qoCwrI)) please contact us via email.
 
 ## Affiliations
 Organizations:
