@@ -41,7 +41,11 @@ To use STM in your use case you need a few input datasets:
   * Interactively gather user input (road closures, new road planning, etc.) via HSlayers based GUI.
   * Generate alternative traffic models in near real-time (secs/mins) and portray it in a web client.
 
-Figure 1. Architecture of PoliVisu platform components for interactive traffic modelling
+&nbsp; 
+
+![Architecture of interactive traffic volume modeling](https://github.com/kolovsky/spark-traffic-modeler/blob/master/Interactive%20traffic%20volume%20modelling-For%20GitHub%20(1).png?raw=true)
+<p align="center">Figure 1. Architecture of components for interactive traffic modeling</p>
+
 ## Where can you try it?
 At the time there is no publicly accessible STM app available. If you would like to get access to alpha release of STM app (demonstrated on the [video](https://youtu.be/5ixN6qoCwrI)) please contact us via email.
 
