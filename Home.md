@@ -1,15 +1,18 @@
 # Spark Traffic Modeler
 **Traffic is dynamic, your decision making should be too!**
 
-_[Video demonstration](https://youtu.be/5ixN6qoCwrI)_
+<p align="justify">Spark Traffic Modeler (STM) is a tool for transport modeling developed in collaboration between traffic engineers, IT and GIS specialist. It can be fully implemented in server environment with an application programming interface (API) for mobile and web applications.  This creates an opportunity for a city or a region government representatives to test various traffic scenarios within seconds without a need to install and learn how to use desktop traffic modelling software or contacting traffic engineers every time a new roadwork appears in the region.</p>
 
-Spark Traffic Modeler (STM) is a tool for transport modeling developed in collaboration between traffic engineers, IT and GIS specialist. It can be fully implemented in server environment with an application programming interface (API) for mobile and web applications.  This creates an opportunity for a city or a region government representatives to test various traffic scenarios within seconds without a need to install and learn how to use desktop traffic modelling software or contacting traffic engineers every time a new roadwork appears in the region.
+[![Traffic Volume Banner](https://github.com/kolovsky/spark-traffic-modeler/blob/master/IntenzitaDopravyPlzenBanner.PNG?raw=true)](https://youtu.be/5ixN6qoCwrI)
+<p align="center"><a href="https://youtu.be/5ixN6qoCwrI" target="blank">demo video</a></p>
+
+
 ## How does it work?
-STM is a server based solution for regional traffic modeling that allows city or a region planners to change various network parameters (see Key Features) and see the effects of those changes in traffic flow in near real-time. This is made possible by STM´s API.
+<p align="justify">STM is a server based solution for regional traffic modeling that allows city or a region planners to change various network parameters (see Key Features) and see the effects of those changes in traffic flow in near real-time. This is made possible by STM´s API.</p>
 
-This allows developers to integrate STM into their web/mobile application or to use a web client based on HSLayers framework.  
+<p align="justify">This allows developers to integrate STM into their web/mobile application or to use a web client based on HSLayers framework.</p>  
 
-This solution is currently being developed for a pilot area of interest - the city of Pilsen. With a Spark Traffic Modeler Application (STM App) city planners will be able to plan long term road closures as well as prepare for short but significant changes in traffic flow such as an important sport/culture event in a city. A STM App will also allow sharing and publication of designed traffic models. 
+<p align="justify">This solution is currently being developed for a pilot area of interest - the city of Pilsen. With a Spark Traffic Modeler Application (STM App) city planners will be able to plan long term road closures as well as prepare for short but significant changes in traffic flow such as an important sport/culture event in a city. A STM App will also allow sharing and publication of designed traffic models.</p> 
 
 ## Key features
 (implemented/_planned_)
