@@ -44,10 +44,11 @@ At the time there is no publicly accessible STM app available. If you would like
 
 ## Affiliations
 Organizations:
-* University of West Bohemia, Department of Geomatics, Department of Informatics.
-* Plan4All
-* HSRS
+* [University of West Bohemia](https://zcu.cz/en/), [Department of Geomatics](https://geomatics.zcu.cz/), [Department of Informatics](http://www.kiv.zcu.cz/en/homepage.html).
+* [Plan4All](https://www.plan4all.eu/)
+* [EDIP](http://www.edip.cz/cs/)
+* [HSRS](http://www.bnhelp.cz/)
 
 Projects:
-* PoliVisu
-* OpenTransportNet
+* [PoliVisu](https://www.polivisu.eu/)
+* [OpenTransportNet](http://opentransportnet.eu/)
