@@ -47,7 +47,7 @@ To use STM in your use case you need a few input datasets:
 <p align="center">Figure 1. Architecture of components for interactive traffic modeling</p>
 
 ## Where can you try it?
-At the time there is no publicly accessible STM app available. If you would like to get access to alpha release of STM app (demonstrated on the [video](https://youtu.be/5ixN6qoCwrI)) please contact us via email.
+At the time there is no publicly accessible STM app available. If you would like to get access to alpha release of STM app (demonstrated on the [video](https://youtu.be/5ixN6qoCwrI)) please contact us at info@plan4all.eu.
 
 ## Affiliations
 Organizations:
