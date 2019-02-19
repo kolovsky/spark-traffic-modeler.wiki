@@ -8,7 +8,7 @@
 
 
 ## How does it work?
-<p align="justify">STM is a server based solution for regional traffic modeling that allows city or a region planners to change various network parameters (see Key Features) and see the effects of those changes in traffic flow in near real-time. This is made possible by STM´s API.</p>
+<p align="justify">STM is a server based solution for regional traffic modeling that allows city or a region planners to change various network parameters (see Key Features) and see the effects of those changes in traffic flow in near real-time. This is made possible by <a href="https://github.com/kolovsky/spark-traffic-modeler-api/wiki" target="blank">STM's API</a>.</p>
 
 <p align="justify">This allows developers to integrate STM into their web/mobile application or to use a web client based on HSLayers framework.</p>  
 
