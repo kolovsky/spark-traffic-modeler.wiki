@@ -8,11 +8,11 @@
 
 
 ## How does it work?
-<p align="justify">STM is a server based solution for regional traffic modeling that allows city or a region planners to change various network parameters (see Key Features) and see the effects of those changes in traffic flow in near real-time. This is made possible by <a href="https://github.com/kolovsky/spark-traffic-modeler-api/wiki" target="blank">STM's API</a>.</p>
+<p align="justify">TM is a server based solution for regional traffic modeling that allows city or a region planners to change various network parameters (see Key Features) and see the effects of those changes in traffic flow in near real-time. This is made possible by <a href="https://github.com/kolovsky/spark-traffic-modeler-api/wiki" target="blank">TM's API</a>.</p>
 
-<p align="justify">This allows developers to integrate STM into their web/mobile application or to use a web client based on HSLayers framework.</p>  
+<p align="justify">This allows developers to integrate TM into their web/mobile application or to use a web client based on HSLayers framework.</p>  
 
-<p align="justify">This solution is currently being developed for a pilot area of interest - the city of Pilsen. With a Traffic Modeler Application (TM App) city planners will be able to plan long term road closures as well as prepare for short but significant changes in traffic flow such as an important sport/culture event in a city. A STM App will also allow sharing and publication of designed traffic models.</p> 
+<p align="justify">This solution is currently being developed for a pilot area of interest - the city of Pilsen. With a Traffic Modeler Application (TM App) city planners will be able to plan long term road closures as well as prepare for short but significant changes in traffic flow such as an important sport/culture event in a city. A TM App will also allow sharing and publication of designed traffic models.</p> 
 
 ## Key features
 (implemented/_planned_)
@@ -28,15 +28,15 @@
 
 
 ## What data do you need?
-To use STM in your use case you need a few input datasets:
+To use TM in your use case you need a few input datasets:
 
-* **Traffic network** that is topologically correct and contains traffic attributes necessary for traffic volume calculation. Mandatory attributes include: road capacity, free flow road speed and allowed intersection directions (”turns”). STM is ready to be implemented for bidirectional and unidirectional road networks.
+* **Traffic network** that is topologically correct and contains traffic attributes necessary for traffic volume calculation. Mandatory attributes include: road capacity, free flow road speed and allowed intersection directions (”turns”). TM is ready to be implemented for bidirectional and unidirectional road networks.
 * **Traffic generators** linked to the traffic network: Traffic generators are zones that model traffic attractivity in the network. Examples of traffic generators are: housing city blocks, schools, office buildings, malls etc. 
 * **Origin-destination matrix** or matrices for different vehicle types and/or time periods.
 * **Traffic census** on road network neuralgic points (used for calibration of the model).
 
 ## Architecture
-* An initial basic traffic model is calculated in the traditional way by traffic engineers that possess in depth knowledge about the area of interested (demography, road network, traffic census) or it can be calculated by STM (then calibration needs to be run as well).
+* An initial basic traffic model is calculated in the traditional way by traffic engineers that possess in depth knowledge about the area of interested (demography, road network, traffic census) or it can be calculated by TM (then calibration needs to be run as well).
 * A client/server solution (see figure 1) then :
   * Interactively gather user input (road closures, new road planning, etc.) via HSlayers based GUI.
   * Generate alternative traffic models in near real-time (secs/mins) and portray it in a web client.
@@ -47,7 +47,7 @@ To use STM in your use case you need a few input datasets:
 <p align="center">Figure 1. Architecture of components for interactive traffic modeling</p>
 
 ## Where can you try it?
-At the time there is no publicly accessible STM app available. If you would like to get access to alpha release of STM app (demonstrated on the [video](https://youtu.be/5ixN6qoCwrI)) please contact us at info@plan4all.eu.
+At the time there is no publicly accessible TM app available. If you would like to get access to alpha release of TM app (demonstrated on the [video](https://youtu.be/5ixN6qoCwrI)) please contact us at info@plan4all.eu.
 
 ## Affiliations
 Organizations:
